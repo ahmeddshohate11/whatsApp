@@ -1,0 +1,36 @@
+name: whats_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_native_splash: ^2.4.0
+
+flutter_native_splash:
+  color: "#ffffff"       # خلفية السبلاتش في Light mode
+  image: assets/images/Logo_light.png
+
+  color_dark: "#000000"  # خلفية السبلاتش في Dark mode
+  image_dark: assets/images/Logo_Dark.png
+
+  android: true
+  ios: true
+  web: false
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
