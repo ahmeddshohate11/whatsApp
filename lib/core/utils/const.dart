@@ -3,3 +3,7 @@ class AppRoutes {
 }
 
 
+class ConstantApp {
+  static const String appName = 'WhatsApp';
+  static const String qrCode = 'assets/images/qr_code_whats.png';
+}

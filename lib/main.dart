@@ -4,11 +4,10 @@ import 'package:whats_app/core/utils/const.dart';
 import 'package:whats_app/firebase_options.dart';
 import 'package:whats_app/presenatation/screens/home_screen.dart';
 
-
 void main() async {
-   WidgetsFlutterBinding.ensureInitialized();
-   await Firebase.initializeApp(
-     options: DefaultFirebaseOptions.currentPlatform,
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
   );
   runApp(const MyApp());
 }
@@ -20,8 +19,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData.light(),
-      initialRoute: 
-      AppRoutes.home,
+      debugShowCheckedModeBanner: false,
+      initialRoute: AppRoutes.home,
       routes: {
         AppRoutes.home: (context) => const HomeWhatsScreen(),
       },
