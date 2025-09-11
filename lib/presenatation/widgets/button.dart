@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:whats_app/core/utils/app_colors.dart';
 
 class CustomeButton extends StatelessWidget {
   const CustomeButton({
@@ -23,7 +24,7 @@ class CustomeButton extends StatelessWidget {
       ),
       child: Text(
         text,
-        style: const TextStyle(fontSize: 16, color: Colors.white),
+        style: const TextStyle(fontSize: 16, color: AppColors.blackColor),
       ),
     );
   }
