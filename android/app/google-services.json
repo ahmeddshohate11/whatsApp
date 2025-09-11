@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "548318900008",
+    "project_id": "flutterfirebase-23f50",
+    "storage_bucket": "flutterfirebase-23f50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548318900008:android:91eaba4931bf8b03102a1d",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvqRZEIjV3mAEA7Y8fqdmKXDVIlcOCvpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548318900008:android:4fa6b40a3ea44105102a1d",
+        "android_client_info": {
+          "package_name": "com.example.whats_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvqRZEIjV3mAEA7Y8fqdmKXDVIlcOCvpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
